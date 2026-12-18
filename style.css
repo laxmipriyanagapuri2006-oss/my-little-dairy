@@ -1,0 +1,279 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe1ec, #e9ddff);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #654b69;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #c56b9c;
+    font-size: 38px;
+}
+
+header p {
+    margin: 10px;
+}
+
+header h3 {
+    margin-top: 15px;
+    color: #9873a5;
+}
+
+section {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 22px;
+    margin: 20px 0;
+    box-shadow: 0 8px 25px rgba(150,100,150,0.12);
+}
+
+h2 {
+    color: #bd78a2;
+    margin-bottom: 12px;
+}
+
+section p {
+    margin-bottom: 18px;
+}
+
+.moods {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.moods button {
+    background: #fff0f6;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.moods button span {
+    display: block;
+    font-size: 13px;
+    margin-top: 8px;
+    color: #765b79;
+}
+
+.moods button:hover,
+.moods button.selected {
+    background: #fbd2e5;
+    border-color: #d98ab5;
+    transform: translateY(-5px);
+}
+
+textarea {
+    width: 100%;
+    height: 130px;
+    padding: 15px;
+    border: 2px solid #f2d5e6;
+    border-radius: 15px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    background: #fffafd;
+}
+
+textarea:focus {
+    border-color: #d98ab5;
+}
+
+.save-btn {
+    background: #d98ab5;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 12px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.save-btn:hover {
+    background: #c16f9e;
+    transform: scale(1.03);
+}
+
+#message {
+    margin-top: 12px;
+    color: #a45e91;
+}
+
+.entry-card {
+    background: #fff0f7;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.entry-card h3 {
+    color: #bd78a2;
+    margin-bottom: 8px;
+}
+
+.entry-card p {
+    margin-top: 8px;
+    white-space: pre-wrap;
+}
+
+
+.delete-btn {
+    background: #f8c6d8;
+    color: #8c456b;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #eea8c4;
+}
+
+
+.stats-card {
+    background: #fff0f7;
+    padding: 18px;
+    border-radius: 15px;
+    margin: 12px 0;
+    text-align: center;
+}
+
+.stats-card h3 {
+    color: #c56b9c;
+    font-size: 28px;
+}
+
+.stats-card p {
+    margin-top: 5px;
+}
+
+.mood-stat {
+    margin: 15px 0;
+}
+
+.mood-stat p {
+    margin-bottom: 6px;
+}
+
+.progress {
+    height: 12px;
+    background: #f4e3ef;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #f3a9ca, #c8a6ed);
+    border-radius: 20px;
+    transition: width 0.5s;
+}
+
+.calendar-section {
+    background: #fff5fa;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 20px;
+    max-width: 600px;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);
+}
+
+.calendar-section h2 {
+    text-align: center;
+    color: #c76b91;
+    margin-bottom: 20px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.calendar-header h3 {
+    color: #b85c85;
+}
+
+.calendar-header button {
+    background: #f5b8d0;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    text-align: center;
+}
+
+.calendar-day {
+    padding: 12px 4px;
+    background: white;
+    border-radius: 10px;
+    color: #8c5470;
+}
+
+.calendar-day.weekday {
+    background: #f8d5e4;
+    font-weight: bold;
+}
+
+.calendar-day.has-entry {
+    background: #f5b8d0;
+    color: #71344f;
+    font-weight: bold;
+}
+
+.calendar-day.selected {
+    outline: 2px solid #c76b91;
+}
+
+.calendar-day:not(.weekday) {
+    cursor: pointer;
+}
+
+.selected-date-entries {
+    margin-top: 25px;
+    color: #a6537a;
+}
+
+#calendarEntries {
+    color: #79536a;
+    margin-top: 10px;
+}

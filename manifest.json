@@ -1,0 +1,23 @@
+
+{
+  "name": "My Little Diary",
+  "short_name": "Little Diary",
+  "description": "Your cute little personal diary",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff5fa",
+  "theme_color": "#f5b8d0",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

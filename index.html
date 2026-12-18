@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Little Diary 🌸</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#f8bbd0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Little Diary">
+
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌸 My Little Diary</h1>
+            <p>A little space for all your feelings 💗</p>
+            <h3 id="today"></h3>
+        </header>
+
+        <section class="mood-section">
+            <h2>How are you feeling today?</h2>
+            <p>Choose your mood!</p>
+
+            <div class="moods">
+                <button onclick="selectMood('Happy', this)">😊<span>Happy</span></button>
+                <button onclick="selectMood('Loved', this)">🥰<span>Loved</span></button>
+                <button onclick="selectMood('Okay', this)">😌<span>Okay</span></button>
+                <button onclick="selectMood('Sad', this)">😢<span>Sad</span></button>
+                <button onclick="selectMood('Angry', this)">😤<span>Angry</span></button>
+            </div>
+        </section>
+
+        <section class="journal">
+            <h2>My Little Journal 📝</h2>
+            <p>Write something about your day...</p>
+
+            <textarea id="diary" placeholder="Dear diary..."></textarea>
+
+            <button class="save-btn" onclick="saveEntry()">Save My Day 💗</button>
+            <p id="message"></p>
+        </section>
+
+
+<section class="stats">
+    <h2>My Mood Statistics 📊</h2>
+
+    <div class="stats-card">
+        <h3 id="totalEntries">0</h3>
+        <p>Total Entries</p>
+    </div>
+
+    <div class="stats-card">
+        <h3 id="topMood">-</h3>
+        <p>My Most Frequent Mood</p>
+    </div>
+
+    <div id="moodCounts"></div>
+</section>
+
+        <section class="history">
+            <h2>My Previous Entries 📖</h2>
+            <div id="entries"></div>
+        </section>
+
+    </div>
+
+
+<section class="calendar-section" id="calendar">
+    <h2>📅 My Diary Calendar</h2>
+
+    <div class="calendar-header">
+        <button id="prevMonth">❮</button>
+        <h3 id="monthYear"></h3>
+        <button id="nextMonth">❯</button>
+    </div>
+
+    <div class="calendar-grid" id="calendarGrid"></div>
+
+    <div class="selected-date-entries">
+        <h3 id="selectedDateTitle">Select a date 💗</h3>
+        <div id="calendarEntries"></div>
+    </div>
+</section>
+    <script src="script.js"></script>
+
+</body>
+</html>
